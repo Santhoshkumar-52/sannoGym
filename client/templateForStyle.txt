@@ -1,0 +1,2 @@
+ <button className="block p-0.5 border w-full mt-[15%] rounded cursor-pointer bg-[var(--primary-color)] text-[var(--text-on-primary)] hover:bg-[var(--primary-hover)]">
+ 

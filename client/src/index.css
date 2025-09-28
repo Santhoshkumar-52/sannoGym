@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+:root {
+  /* Backgrounds */
+
+  --bg-main: #f8f9fa; /* Slightly off-white for page background */
+  --bg-section: #f1f3f5; /* Soft light gray for sections */
+  --bg-subsection: #e9ecef; /* Slightly darker soft white for cards/subsections */
+
+  /* ===========================
+     Shadows
+  ============================ */
+  --shadow-main: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow for sections/cards */
+  --shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.1); /* Slightly stronger shadow on hover */
+
+  /* ===========================
+     Borders
+  ============================ */
+  --border-color: #dee2e6; /* Light gray border for separation */
+  --border-hover: #ef4444; /* Accent red border on hover/focus */
+
+  /* Primary / Buttons */
+  --primary-color: #ef4444;
+  --primary-hover: #dc2626;
+  --primary-active: #b91c1c;
+  --primary-focus: #fca5a5;
+  --text-on-primary: #ffffff;
+
+  /* Secondary / Buttons */
+  --secondary-color: #22c55e;
+  --secondary-hover: #16a34a;
+  --secondary-active: #15803d;
+  --secondary-focus: #bbf7d0;
+  --text-on-secondary: #ffffff;
+
+  /* Text Colors */
+  --text-color: #f9fafb;
+  --text-secondary: #d1d5db;
+  --text-placeholder: #cbd5e7;
+  --text-muted: #6b7280;
+
+  /* Form / Input Elements */
+  --input-bg: rgba(255, 255, 255, 0.15);
+  --input-border: #374151;
+  --input-hover: #9ca3af;
+  --input-focus-ring: #ef4444;
+
+  /* Shadows */
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.45);
+
+  /* Save Button Green Palette */
+  --color-save: #28a745; /* Main green for Save */
+  --color-save-hover: #218838; /* Darker green for hover */
+  --color-save-active: #1e7e34; /* Deep green for active/click */
+  --color-save-light: #c3e6cb; /* Soft green for focus outline */
+  --color-white: #ffffff; /* White text */
+
+  --color-delete: #dc3545; /* Deep red for delete */
+  --color-delete-hover: #c82333; /* Slightly darker red for hover */
+  --color-delete-active: #a71d2a; /* Dark red for active/click */
+  --color-delete-light: #f5b7b1; /* Soft red/pink for focus outline */
+  --color-white: #ffffff; /* White text */
+
+  --color-clear: #e9ecef; /* Light gray for Clear button */
+  --color-clear-hover: #ced4da; /* Slightly darker gray on hover */
+  --color-clear-active: #adb5bd; /* Darker gray for active */
+  --color-clear-light: #f8f9fa; /* Soft gray for focus outline */
+  --color-black: #212529;
+
+  --color-update: #f76c6c;
+  --color-update-hover: #f25c5c;
+  --color-update-active: #d94a4a;
+  --color-update-light: #ffd6d6;
+
+  --color-back: #6c757d;
+  --color-back-hover: #5a6268;
+  --color-back-active: #495057;
+  --color-back-light: #d6d8db;
+}
+
+input:required,
+textarea:required,
+select:required {
+  border-right: 4px solid red;
+}
+/* Save button */
+button[name="save"] {
+  background-color: var(--color-save);
+  color: var(--color-white);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+button[name="save"]:hover {
+  background-color: var(--color-save-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+button[name="save"]:active {
+  background-color: var(--color-save-active);
+}
+button[name="save"]:focus {
+  outline: 2px solid var(--color-save-light);
+  outline-offset: 2px;
+}
+/* Delete Buttonm */
+button[name="delete"] {
+  background-color: var(--color-delete);
+  color: var(--color-white);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+button[name="delete"]:hover {
+  background-color: var(--color-delete-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+button[name="delete"]:active {
+  background-color: var(--color-delete-active);
+}
+button[name="delete"]:focus {
+  outline: 2px solid var(--color-delete-light);
+  outline-offset: 2px;
+}
+
+/* Clear button  */
+button[name="clear"] {
+  background-color: var(--color-clear);
+  color: var(--color-black);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-clear-hover);
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+button[name="clear"]:hover {
+  background-color: var(--color-clear-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+button[name="clear"]:active {
+  background-color: var(--color-clear-active);
+}
+
+button[name="clear"]:focus {
+  outline: 2px solid var(--color-clear-light);
+  outline-offset: 2px;
+}
+/* Back Button */
+button[name="back"] {
+  background-color: var(--color-back);
+  color: var(--color-white);
+}
+button[name="back"]:hover {
+  background-color: var(--color-back-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+button[name="back"]:active {
+  background-color: var(--color-back-active);
+}
+button[name="back"]:focus {
+  outline: 2px solid var(--color-back-light);
+  outline-offset: 2px;
+}
+/* Update Button */
+button[name="update"] {
+  background-color: var(--color-update);
+  color: var(--color-white);
+}
+button[name="update"]:hover {
+  background-color: var(--color-update-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+button[name="update"]:active {
+  background-color: var(--color-update-active);
+}
+button[name="update"]:focus {
+  outline: 2px solid var(--color-update-light);
+  outline-offset: 2px;
+}
+.badge-1 {
+  background-color: red;
+}
+.dataTableContainer{
+  width:100%;
+  overflow-x: auto;
+}
+
+/*  */
